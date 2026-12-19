@@ -1,5 +1,5 @@
 import java.util.*;
-public class question_1 {
+public class IncomeTaxCal {
     public static void main(String[] args) {
         Scanner scn = new Scanner(System.in);
         System.out.println("Enter your Income");

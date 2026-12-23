@@ -10,8 +10,8 @@ public class RowCleaner{
                 mat[i][j] = scn.nextInt();
             }
         }
-        boolean row[] = new boolean[m];
-        boolean col[] = new boolean[n];
+        boolean row[] = new boolean[3];
+        boolean col[] = new boolean[3];
         for(int i=0; i<m; i++){
             for(int j=0; j<n; j++){
                 if(mat[i][j] == 0){
